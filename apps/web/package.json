@@ -16,7 +16,7 @@
     "@object-ui/components": "^2.0.0",
     "@object-ui/core": "^2.0.0",
     "@object-ui/data-objectstack": "^2.0.0",
-    "@object-ui/fields": "^2.0.0",
+    "@object-ui/fields": "^3.0.3",
     "@object-ui/layout": "^2.0.0",
     "@object-ui/react": "^2.0.0",
     "@objectstack/client": "3.0.9",
