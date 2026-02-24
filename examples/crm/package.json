@@ -17,10 +17,10 @@
     "test": "echo 'skipped — example project'"
   },
   "dependencies": {
-    "@objectstack/spec": "3.0.6"
+    "@objectstack/spec": "3.0.9"
   },
   "devDependencies": {
     "typescript": "^5.0.0",
-    "@objectstack/cli": "^3.0.6"
+    "@objectstack/cli": "^3.0.9"
   }
 }

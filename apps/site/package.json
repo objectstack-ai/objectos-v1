@@ -11,8 +11,8 @@
   },
   "dependencies": {
     "fumadocs-core": "^16.4.11",
-    "fumadocs-docgen": "^3.0.6",
-    "fumadocs-mdx": "^14.2.7",
+    "fumadocs-docgen": "^3.0.7",
+    "fumadocs-mdx": "^14.2.8",
     "fumadocs-twoslash": "^3.1.13",
     "fumadocs-ui": "^16.4.11",
     "lucide-react": "^0.563.0",

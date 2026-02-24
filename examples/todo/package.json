@@ -17,14 +17,14 @@
     "test": "echo 'skipped — example project'"
   },
   "dependencies": {
-    "@objectstack/client": "3.0.6",
-    "@objectstack/driver-memory": "^3.0.6",
-    "@objectstack/objectql": "^3.0.6",
-    "@objectstack/runtime": "^3.0.6",
-    "@objectstack/spec": "3.0.6"
+    "@objectstack/client": "3.0.9",
+    "@objectstack/driver-memory": "^3.0.9",
+    "@objectstack/objectql": "^3.0.9",
+    "@objectstack/runtime": "^3.0.9",
+    "@objectstack/spec": "3.0.9"
   },
   "devDependencies": {
-    "@objectstack/cli": "^3.0.6",
+    "@objectstack/cli": "^3.0.9",
     "typescript": "^5.0.0"
   }
 }
