@@ -13,7 +13,7 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "@object-ui/components": "^2.0.0",
+    "@object-ui/components": "^3.0.3",
     "@object-ui/core": "^2.0.0",
     "@object-ui/data-objectstack": "^2.0.0",
     "@object-ui/fields": "^3.0.3",
