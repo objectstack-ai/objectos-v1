@@ -19,7 +19,7 @@
     "@objectstack/spec": "3.0.9"
   },
   "optionalDependencies": {
-    "axios": "^1.13.5",
+    "axios": "^1.13.6",
     "handlebars": "^4.7.8",
     "nodemailer": "^6.9.15"
   },
