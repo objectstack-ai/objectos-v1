@@ -10,7 +10,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: ^1.19.0
-        version: 1.19.9(hono@4.11.9)
+        version: 1.19.9(hono@4.12.5)
       '@objectos/agent':
         specifier: workspace:*
         version: link:packages/agent
@@ -87,8 +87,8 @@ importers:
         specifier: ^0.1.4
         version: 0.1.4
       hono:
-        specifier: ^4.11.9
-        version: 4.11.9
+        specifier: ^4.12.5
+        version: 4.12.5
       pino:
         specifier: ^10.3.1
         version: 10.3.1
@@ -5820,8 +5820,8 @@ packages:
   help-me@5.0.0:
     resolution: {integrity: sha512-7xgomUX6ADmcYzFik0HzAxh/73YlKR9bmFzf51CZwR+b6YtzU2m0u49hQCqV6SvlqIqsaxovfwdvbnsw3b/zpg==}
 
-  hono@4.11.9:
-    resolution: {integrity: sha512-Eaw2YTGM6WOxA6CXbckaEvslr2Ne4NFsKrvc0v97JD5awbmeBLO5w9Ho9L9kmKonrwF9RJlW6BxT1PVv/agBHQ==}
+  hono@4.12.5:
+    resolution: {integrity: sha512-3qq+FUBtlTHhtYxbxheZgY8NIFnkkC/MR8u5TTsr7YZ3wixryQ3cCwn3iZbg8p8B88iDBBAYSfZDS75t8MN7Vg==}
     engines: {node: '>=16.9.0'}
 
   hookable@5.5.3:
@@ -9340,9 +9340,9 @@ snapshots:
       next: 16.1.6(@babel/core@7.29.0)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       tailwindcss: 4.1.18
 
-  '@hono/node-server@1.19.9(hono@4.11.9)':
+  '@hono/node-server@1.19.9(hono@4.12.5)':
     dependencies:
-      hono: 4.11.9
+      hono: 4.12.5
 
   '@humanfs/core@0.19.1': {}
 
@@ -10189,10 +10189,10 @@ snapshots:
 
   '@objectstack/plugin-hono-server@3.0.9(pino@10.3.1)':
     dependencies:
-      '@hono/node-server': 1.19.9(hono@4.11.9)
+      '@hono/node-server': 1.19.9(hono@4.12.5)
       '@objectstack/core': 3.0.9(pino@10.3.1)
       '@objectstack/spec': 3.0.9
-      hono: 4.11.9
+      hono: 4.12.5
     transitivePeerDependencies:
       - pino
 
@@ -13425,7 +13425,7 @@ snapshots:
 
   help-me@5.0.0: {}
 
-  hono@4.11.9: {}
+  hono@4.12.5: {}
 
   hookable@5.5.3: {}
 
