@@ -66,8 +66,8 @@ importers:
         specifier: workspace:*
         version: link:packages/workflow
       '@objectstack/driver-memory':
-        specifier: 3.0.9
-        version: 3.0.9(pino@10.3.1)
+        specifier: 3.2.1
+        version: 3.2.1(pino@10.3.1)
       '@objectstack/objectql':
         specifier: 3.0.9
         version: 3.0.9(pino@10.3.1)
@@ -104,7 +104,7 @@ importers:
         version: 10.0.1(eslint@10.0.2(jiti@2.6.1))
       '@objectstack/cli':
         specifier: ^3.0.9
-        version: 3.0.9(@objectstack/core@3.0.9(pino@10.3.1))(esbuild@0.27.3)(pino@10.3.1)
+        version: 3.0.9(@objectstack/core@3.2.1(pino@10.3.1))(esbuild@0.27.3)(pino@10.3.1)
       '@types/jest':
         specifier: ^30.0.0
         version: 30.0.0
@@ -350,7 +350,7 @@ importers:
     devDependencies:
       '@objectstack/cli':
         specifier: ^3.0.9
-        version: 3.0.9(@objectstack/core@3.0.9(pino@10.3.1))(esbuild@0.27.3)(pino@10.3.1)
+        version: 3.0.9(@objectstack/core@3.2.1(pino@10.3.1))(esbuild@0.27.3)(pino@10.3.1)
       typescript:
         specifier: ^5.0.0
         version: 5.9.3
@@ -361,8 +361,8 @@ importers:
         specifier: 3.0.9
         version: 3.0.9(pino@10.3.1)
       '@objectstack/driver-memory':
-        specifier: ^3.0.9
-        version: 3.0.9(pino@10.3.1)
+        specifier: ^3.2.1
+        version: 3.2.1(pino@10.3.1)
       '@objectstack/objectql':
         specifier: ^3.0.9
         version: 3.0.9(pino@10.3.1)
@@ -375,7 +375,7 @@ importers:
     devDependencies:
       '@objectstack/cli':
         specifier: ^3.0.9
-        version: 3.0.9(@objectstack/core@3.0.9(pino@10.3.1))(esbuild@0.27.3)(pino@10.3.1)
+        version: 3.0.9(@objectstack/core@3.2.1(pino@10.3.1))(esbuild@0.27.3)(pino@10.3.1)
       typescript:
         specifier: ^5.0.0
         version: 5.9.3
@@ -2594,8 +2594,19 @@ packages:
       pino:
         optional: true
 
+  '@objectstack/core@3.2.1':
+    resolution: {integrity: sha512-wi1bX0+s0hypf+rINbRGC93N+WG5K1JqBqrmgrHO+BdSq4BoLA8vw4inhxn0wJr7iqcHkofIdLKcANsB8vPkSg==}
+    peerDependencies:
+      pino: ^8.0.0
+    peerDependenciesMeta:
+      pino:
+        optional: true
+
   '@objectstack/driver-memory@3.0.9':
     resolution: {integrity: sha512-KN7JqDK1RpCjPXW0jF6NVCQU/n/dbFNZkBc3c38I7KqBg7XKRG3NEigGwRQGMB7YiWZ29iJ8rCnKK6yGqzeIQA==}
+
+  '@objectstack/driver-memory@3.2.1':
+    resolution: {integrity: sha512-bLQpJ8zfvvGn43uojsrPDgpfKJpwvuKfEtjV4Sue/2KIe3Awefmfy+Do3nsOkOIrjqdLX7RxjH/ikJQxbehlPg==}
 
   '@objectstack/objectql@3.0.6':
     resolution: {integrity: sha512-HJJ1SysK4uk1/uJw5ldAHGJjNuyulVObW5wmiWH25jdmd3qyzY+eNKCuKllO71iOj+w+g+ojvqVrb4GxR7Gyew==}
@@ -2625,6 +2636,10 @@ packages:
 
   '@objectstack/spec@3.0.9':
     resolution: {integrity: sha512-VQKm4omZIYOqVQKUpCj1Ef3cpGXX88lqAN8hpY1BgKnuP9pqJk7KvwHie7iSajIm2R5x/U+kZegSqQsSC8iQKw==}
+    engines: {node: '>=18.0.0'}
+
+  '@objectstack/spec@3.2.1':
+    resolution: {integrity: sha512-Nov8qdpORhQuZgtxnQ6lrQVQtfrcHvmuEILtunTeoFrumLzCO+yxOQMT/Ol/8XA6BzAopksCV1o1xNzdUfXEsA==}
     engines: {node: '>=18.0.0'}
 
   '@objectstack/types@3.0.6':
@@ -10080,9 +10095,9 @@ snapshots:
       '@objectstack/spec': 3.0.9
       zod: 4.3.6
 
-  '@objectstack/cli@3.0.9(@objectstack/core@3.0.9(pino@10.3.1))(esbuild@0.27.3)(pino@10.3.1)':
+  '@objectstack/cli@3.0.9(@objectstack/core@3.2.1(pino@10.3.1))(esbuild@0.27.3)(pino@10.3.1)':
     dependencies:
-      '@objectstack/core': 3.0.9(pino@10.3.1)
+      '@objectstack/core': 3.2.1(pino@10.3.1)
       '@objectstack/driver-memory': 3.0.9(pino@10.3.1)
       '@objectstack/objectql': 3.0.9(pino@10.3.1)
       '@objectstack/plugin-hono-server': 3.0.9(pino@10.3.1)
@@ -10136,10 +10151,26 @@ snapshots:
     optionalDependencies:
       pino: 10.3.1
 
+  '@objectstack/core@3.2.1(pino@10.3.1)':
+    dependencies:
+      '@objectstack/spec': 3.2.1
+      pino-pretty: 13.1.3
+      zod: 4.3.6
+    optionalDependencies:
+      pino: 10.3.1
+
   '@objectstack/driver-memory@3.0.9(pino@10.3.1)':
     dependencies:
       '@objectstack/core': 3.0.9(pino@10.3.1)
       '@objectstack/spec': 3.0.9
+      mingo: 7.2.0
+    transitivePeerDependencies:
+      - pino
+
+  '@objectstack/driver-memory@3.2.1(pino@10.3.1)':
+    dependencies:
+      '@objectstack/core': 3.2.1(pino@10.3.1)
+      '@objectstack/spec': 3.2.1
       mingo: 7.2.0
     transitivePeerDependencies:
       - pino
@@ -10223,6 +10254,10 @@ snapshots:
       zod: 4.3.6
 
   '@objectstack/spec@3.0.9':
+    dependencies:
+      zod: 4.3.6
+
+  '@objectstack/spec@3.2.1':
     dependencies:
       zod: 4.3.6
 

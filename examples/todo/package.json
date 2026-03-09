@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "@objectstack/client": "3.0.9",
-    "@objectstack/driver-memory": "^3.0.9",
+    "@objectstack/driver-memory": "^3.2.1",
     "@objectstack/objectql": "^3.0.9",
     "@objectstack/runtime": "^3.0.9",
     "@objectstack/spec": "3.0.9"
