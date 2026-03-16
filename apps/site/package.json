@@ -12,7 +12,7 @@
   "dependencies": {
     "fumadocs-core": "^16.4.11",
     "fumadocs-docgen": "^3.0.8",
-    "fumadocs-mdx": "^14.2.9",
+    "fumadocs-mdx": "^14.2.10",
     "fumadocs-twoslash": "^3.1.14",
     "fumadocs-ui": "^16.4.11",
     "lucide-react": "^0.563.0",
@@ -27,7 +27,7 @@
     "@types/node": "^25.2.0",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.0.5",
-    "postcss": "^8.4.49",
+    "postcss": "^8.5.8",
     "tailwindcss": "^4.1.0",
     "tsup": "^8.5.1",
     "typescript": "^5.9.3"
