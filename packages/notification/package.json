@@ -20,7 +20,7 @@
   },
   "optionalDependencies": {
     "axios": "^1.13.6",
-    "handlebars": "^4.7.8",
+    "handlebars": "^4.7.9",
     "nodemailer": "^6.9.15"
   },
   "devDependencies": {
